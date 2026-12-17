@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collections and search | Orme theme documentation</title>
+<meta name="description" content="Listings are where the catalog is the most visible: a colored band, a filter line, and the objects on plates or in a list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+<nav aria-label="Documentation">
+<a class="brand" href="index.html">Orme</a>
+<p class="sub">Theme documentation, version 1.0.0</p>
+<ol>
+<li><a href="index.html"><span>01</span>Getting started</a></li>
+<li><a href="catalog.html"><span>02</span>The catalog</a></li>
+<li><a href="theme-settings.html"><span>03</span>Theme settings</a></li>
+<li><a href="sections.html"><span>04</span>Sections</a></li>
+<li><a href="product-page.html"><span>05</span>Product page</a></li>
+<li><a href="collections-search.html" aria-current="page"><span>06</span>Collections and search</a></li>
+<li><a href="cart-pages.html"><span>07</span>Cart and other pages</a></li>
+<li><a href="demo-stores.html"><span>08</span>Recreate the demos</a></li>
+<li><a href="faq.html"><span>09</span>FAQ</a></li>
+<li><a href="custom-code.html"><span>10</span>Custom code</a></li>
+<li><a href="support.html"><span>11</span>Support</a></li>
+<li><a href="changelog.html"><span>12</span>Changelog</a></li>
+</ol>
+</nav>
+<div>
+<header class="band" style="--c:#E8623F">
+<div class="no">Nº 06 of 12</div>
+<h1>Collections and search</h1>
+<p class="lead">Listings are where the catalog is the most visible: a colored band, a filter line, and the objects on plates or in a list.</p>
+</header>
+<main id="content">
+<h2 id="collection">Collection page</h2>
+<p>The band takes the color, the number and the pictogram of the collection in the catalog. Under it, the other collections of the catalog follow as thin bands.</p>
+<table><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td><strong>Edition line</strong></td><td>Free text, at the top right of the band.</td></tr>
+<tr><td><strong>Story link</strong></td><td>Under the description: Read the story of the collection. Connect it to a collection metafield to give each collection its own.</td></tr>
+</tbody></table>
+<h3>Tiles</h3>
+<p>Two optional blocks add a tile inside the grid. The tiles go after the 4th and the 8th object, on the first page and without filters.</p>
+<table><thead><tr><th>Block</th><th>Settings</th></tr></thead><tbody>
+<tr><td><strong>Photo</strong></td><td><strong>Image</strong> (empty: the image of the collection; without either, the tile is not shown), <strong>Label</strong>, <strong>Heading</strong> and <strong>Link</strong>.</td></tr>
+<tr><td><strong>Note</strong></td><td><strong>Label</strong>, <strong>Text</strong> and <strong>Footnote</strong>, on a plain plate.</td></tr>
+</tbody></table>
+<h2 id="filters">Filters and sort</h2>
+<p>Orme shows the filters you set in Shopify. Install the free <strong>Shopify Search &amp; Discovery</strong> app to choose them and their order.</p>
+<ul>
+  <li>The first list filter of your shop becomes the tabs of the line, with All first and a count on each value. Product type works well there.</li>
+  <li>The other filters and the sort open as a second line under the bar. Several values of one filter add up. The price filter has two fields.</li>
+  <li>On a phone, the tabs scroll on one line and the other filters fold into one button.</li>
+</ul>
+<p>Filters shown as swatches in Search &amp; Discovery keep their swatches in the theme.</p>
+
+<h2 id="views">Plates and list</h2>
+<p>Visitors switch between two views. <strong>Plates</strong> shows each object on its plate, with its tag, its reference and its price. <strong>List</strong> shows one line per object with five columns: Number, Object, Type, Dimensions and Price.</p>
+<p>The Dimensions column reads the product metafield <code>custom.dimensions</code> (single line text). Without it, the column stays empty.</p>
+<p>Listings show twelve objects, then a tile loads the next twelve.</p>
+
+<h2 id="quick-add">Adding to the cart from a plate</h2>
+<p>On hover, a plate shows an add button in the color of the collection. A product with one variant goes straight to the cart, and a notification confirms it. A product with several variants leads to its page. A sold out product has no button.</p>
+
+<h2 id="search">Search</h2>
+<p>Search suggests objects, collections, pages and articles while the visitor types. The results page uses the same filter line and the same two views as a collection.</p>
+
+<h2 id="list-collections">Collections list</h2>
+<p>The page at <code>/collections</code> lists your collections as bands. The collections of the catalog menu keep their color and their number.</p>
+<div class="next"><a href="product-page.html">Previous: Product page</a><a href="cart-pages.html">Next: Cart and other pages</a></div>
+</main>
+<footer>Orme is a Shopify theme by Webesencia. <a href="support.html">Support</a></footer>
+</div>
+</div>
+</body>
+</html>

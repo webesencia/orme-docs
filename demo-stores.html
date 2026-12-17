@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recreate the demos | Orme theme documentation</title>
+<meta name="description" content="The two demo stores only use the sections and settings of the theme. Here is how each one is built, so you can reproduce it with your own products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+<nav aria-label="Documentation">
+<a class="brand" href="index.html">Orme</a>
+<p class="sub">Theme documentation, version 1.0.0</p>
+<ol>
+<li><a href="index.html"><span>01</span>Getting started</a></li>
+<li><a href="catalog.html"><span>02</span>The catalog</a></li>
+<li><a href="theme-settings.html"><span>03</span>Theme settings</a></li>
+<li><a href="sections.html"><span>04</span>Sections</a></li>
+<li><a href="product-page.html"><span>05</span>Product page</a></li>
+<li><a href="collections-search.html"><span>06</span>Collections and search</a></li>
+<li><a href="cart-pages.html"><span>07</span>Cart and other pages</a></li>
+<li><a href="demo-stores.html" aria-current="page"><span>08</span>Recreate the demos</a></li>
+<li><a href="faq.html"><span>09</span>FAQ</a></li>
+<li><a href="custom-code.html"><span>10</span>Custom code</a></li>
+<li><a href="support.html"><span>11</span>Support</a></li>
+<li><a href="changelog.html"><span>12</span>Changelog</a></li>
+</ol>
+</nav>
+<div>
+<header class="band" style="--c:#F2C14E">
+<div class="no">Nº 08 of 12</div>
+<h1>Recreate the demos</h1>
+<p class="lead">The two demo stores only use the sections and settings of the theme. Here is how each one is built, so you can reproduce it with your own products.</p>
+</header>
+<main id="content">
+<p>Demo images are not included with the theme. Use your own photos: on white for the Orme look, full frame for the Noyer look.</p>
+
+<h2 id="orme">Orme, objects for the home</h2>
+<ol>
+  <li>Create five collections and add them to the catalog menu in this order: Table, Kitchen, Light, Linen, Desk. Under each one, add sub-links to its product types.</li>
+  <li>Keep the default colors of <strong>Theme settings</strong>, <strong>Catalog</strong> and the pictograms Plate, Saucepan, Lamp, Linen and Pencil.</li>
+  <li>Leave <strong>Product images</strong> on <strong>Blend into the plate</strong> and use packshots on a pure white background.</li>
+  <li>Give each product a three-digit SKU, from 001 up.</li>
+</ol>
+<h3>Home page</h3>
+<table><thead><tr><th>Section</th><th>Content</th></tr></thead><tbody>
+<tr><td><strong>Ring hero</strong></td><td>A collection of twelve new products, the heading on two lines, the edition line Edition 04, winter 2026.</td></tr>
+<tr><td><strong>Collections, fixed text</strong></td><td>Five Collection blocks, one per catalog collection, each with a sentence and a featured product.</td></tr>
+<tr><td><strong>Collection index</strong></td><td>Heading: Collection index.</td></tr>
+<tr><td><strong>Featured products</strong></td><td>The collection of new products, with the link label The [count] new objects.</td></tr>
+<tr><td><strong>Brand statement</strong></td><td>One sentence about the house, a thumbnail of a mug, a wide photo of the workshop.</td></tr>
+</tbody></table>
+<h2 id="noyer">Noyer, a fine food shop</h2>
+<ol>
+  <li>Create five collections and add them to the catalog menu: Oils, Preserves, Spices, Tea, Sweets.</li>
+  <li>In <strong>Theme settings</strong>, <strong>Colors</strong>: Paper #141512, Plate #1F211C, Ink #EDEBE3, Secondary text #9C9E94, Footer #6E1F2A, Dark text on color #141512, Light text on color #EDEBE3.</li>
+  <li>In <strong>Theme settings</strong>, <strong>Catalog</strong>: colors #D9A441, #D45C39, #8FA36B, #E6B8A2 and #7FA8B8, with the pictograms Bottle, Jar, Saucepan, Cup and Plate.</li>
+  <li>Set <strong>Product images</strong> to <strong>Cover, cropped</strong> and use full photos with a dark background.</li>
+</ol>
+<p>The home page uses the same five sections as Orme, with a collection named Harvest 2026 in the Ring hero and in the Featured products.</p>
+
+<h2 id="metafields">Metafields</h2>
+<p>Both demos use four product metafields, created in <strong>Settings</strong>, <strong>Metafields and metaobjects</strong>, all of the type single line text.</p>
+<table><thead><tr><th>Metafield</th><th>Use</th></tr></thead><tbody>
+<tr><td><strong><code>custom.dimensions</code></strong></td><td>Dimensions in Orme, net content in Noyer. Also read by the Dimensions column of the list view.</td></tr>
+<tr><td><strong><code>custom.material</code></strong></td><td>Material in Orme, ingredients in Noyer.</td></tr>
+<tr><td><strong><code>custom.care</code></strong></td><td>Care in Orme, storage in Noyer.</td></tr>
+<tr><td><strong><code>custom.origin</code></strong></td><td>Where the product is made.</td></tr>
+</tbody></table>
+<p>On the product template, the Technical sheet has one Row block per metafield, with its value connected to the metafield, and three Fold blocks with a text shared by every product.</p>
+
+<h2 id="other-pages">Other pages</h2>
+<ul>
+  <li><strong>The story page</strong> is a page template with these sections under the content: Image with text, Rich text, Image with text, FAQ.</li>
+  <li><strong>The collection page</strong> has a Photo tile that links to the journal and a Note tile.</li>
+  <li><strong>The cart</strong> has a free shipping threshold of 90 in Orme and 60 in Noyer.</li>
+  <li><strong>Filters</strong> come from the Shopify Search &amp; Discovery app, with Product type first, then Availability and Price.</li>
+</ul>
+<div class="next"><a href="cart-pages.html">Previous: Cart and other pages</a><a href="faq.html">Next: FAQ</a></div>
+</main>
+<footer>Orme is a Shopify theme by Webesencia. <a href="support.html">Support</a></footer>
+</div>
+</div>
+</body>
+</html>

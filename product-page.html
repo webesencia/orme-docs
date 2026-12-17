@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product page | Orme theme documentation</title>
+<meta name="description" content="The product page has three sections: the Product, the Technical sheet and Goes with. Each element of the product is a block you can move or hide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+<nav aria-label="Documentation">
+<a class="brand" href="index.html">Orme</a>
+<p class="sub">Theme documentation, version 1.0.0</p>
+<ol>
+<li><a href="index.html"><span>01</span>Getting started</a></li>
+<li><a href="catalog.html"><span>02</span>The catalog</a></li>
+<li><a href="theme-settings.html"><span>03</span>Theme settings</a></li>
+<li><a href="sections.html"><span>04</span>Sections</a></li>
+<li><a href="product-page.html" aria-current="page"><span>05</span>Product page</a></li>
+<li><a href="collections-search.html"><span>06</span>Collections and search</a></li>
+<li><a href="cart-pages.html"><span>07</span>Cart and other pages</a></li>
+<li><a href="demo-stores.html"><span>08</span>Recreate the demos</a></li>
+<li><a href="faq.html"><span>09</span>FAQ</a></li>
+<li><a href="custom-code.html"><span>10</span>Custom code</a></li>
+<li><a href="support.html"><span>11</span>Support</a></li>
+<li><a href="changelog.html"><span>12</span>Changelog</a></li>
+</ol>
+</nav>
+<div>
+<header class="band" style="--c:#C9B3EA">
+<div class="no">Nº 05 of 12</div>
+<h1>Product page</h1>
+<p class="lead">The product page has three sections: the Product, the Technical sheet and Goes with. Each element of the product is a block you can move or hide.</p>
+</header>
+<main id="content">
+<h2 id="gallery">The gallery</h2>
+<p>The first view is the media of the selected variant. With <strong>Theme settings</strong>, <strong>Products</strong> on Blend, the first photo of the product and the photos of the variants sit on the plate; the other photos fill the screen. The name of a view is the alt text of its media, so give your photos short alt texts such as Front, Detail or On the table.</p>
+<p>The gallery shows images, Shopify videos, YouTube or Vimeo videos and 3D models. A product with one photo shows it alone, without the counter.</p>
+
+<h2 id="blocks">Blocks of the Product section</h2>
+<table><thead><tr><th>Block</th><th>What it shows</th></tr></thead><tbody>
+<tr><td><strong>Title</strong></td><td>The collection, the status and the reference, then the name.</td></tr>
+<tr><td><strong>Price</strong></td><td>The price, the compare-at price, the unit price and the tax line. <strong>Note</strong>: a short text next to the price, the same for every product.</td></tr>
+<tr><td><strong>Description</strong></td><td>The description of the product.</td></tr>
+<tr><td><strong>Variant picker</strong></td><td>An option whose values have swatches (Shopify product options) shows them; any other option shows segments.</td></tr>
+<tr><td><strong>Buy buttons</strong></td><td>Quantity, add to cart and, with <strong>Show express payment</strong> on, Shopify's dynamic checkout buttons. A gift card product also shows the form to send it to a recipient. A product with subscriptions shows its purchase options.</td></tr>
+<tr><td><strong>Pickup in store</strong></td><td>Shown when the variant can be picked up at one of your locations (Settings, Shipping and delivery).</td></tr>
+<tr><td><strong>Custom Liquid</strong></td><td>App snippets or other code.</td></tr>
+<tr><td><strong>App blocks</strong></td><td>The blocks of the apps you have installed.</td></tr>
+</tbody></table>
+<h2 id="status">The status of a product</h2>
+<p>The tag of a product says one fact, in this order.</p>
+<table><thead><tr><th>Status</th><th>When it shows</th></tr></thead><tbody>
+<tr><td><strong>Sold out</strong></td><td>No variant is available.</td></tr>
+<tr><td><strong>Last pieces</strong></td><td>Shopify tracks the stock of every available variant and five pieces or fewer are left in all.</td></tr>
+<tr><td><strong>New</strong></td><td>The product has the tag <code>new</code>.</td></tr>
+</tbody></table>
+<h2 id="swatches">Color swatches</h2>
+<p>Swatches come from Shopify, not from a theme setting. In the product, give the product a category, then connect the color option to the <strong>Color</strong> category metafield and choose a color for each value. The Variant picker then shows a swatch for each value. Options without swatches stay as text segments.</p>
+
+<h2 id="specs">Technical sheet</h2>
+<p>A table of facts about the product, with large figures above and folds below. It takes up to 24 blocks.</p>
+<table><thead><tr><th>Block</th><th>What it shows</th></tr></thead><tbody>
+<tr><td><strong>Figure</strong></td><td>A <strong>Label</strong> and a <strong>Value</strong> in very large, such as 24 cm. Three figures at most.</td></tr>
+<tr><td><strong>Row</strong></td><td>A <strong>Label</strong> and a <strong>Value</strong>: a line of the table.</td></tr>
+<tr><td><strong>Fold</strong></td><td>A <strong>Heading</strong> and a <strong>Content</strong>. Connect it to a product metafield, or write one text for every product.</td></tr>
+</tbody></table>
+<p>Connect each value to a product metafield to give each product its own. An empty value is left out. When the theme settings show the reference, it opens the table. The first fold is open.</p>
+<p>To connect a value, click the connect icon next to the field in the theme editor and choose the metafield. See <a href="demo-stores.html#metafields">the metafields of the demo stores</a> for an example.</p>
+
+<h2 id="goes-with">Goes with</h2>
+<p>Shopify's recommendations: the complementary products first (set in the Shopify Search &amp; Discovery app), then the related ones, four at most. Without any, the heading is hidden. Below, the band of the collection of the product leads back to the listing.</p>
+<div class="next"><a href="sections.html">Previous: Sections</a><a href="collections-search.html">Next: Collections and search</a></div>
+</main>
+<footer>Orme is a Shopify theme by Webesencia. <a href="support.html">Support</a></footer>
+</div>
+</div>
+</body>
+</html>
